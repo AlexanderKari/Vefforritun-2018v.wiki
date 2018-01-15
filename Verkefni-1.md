@@ -1,0 +1,1 @@
+1. Hvað er Ubuntu Server? Útskýrðu með eigin orðum?: 
