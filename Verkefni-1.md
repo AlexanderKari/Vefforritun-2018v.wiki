@@ -7,7 +7,9 @@ Nginx hefur stækkað í vinsæld siðan það kom út vegna þess að hún nota
 3.Eftirfarandi application servers (ásamt fleirum) er hægt að nota fyrir python á server. Berðu
 þá saman (kosti og galla) og útskýrðu nánar tilgang þeirra.
 
-a. Common Gateway Interface (CGI): Helstu kostir CGI Kerfis er einfaldleiki þess. Þróun 
+a. Common Gateway Interface (CGI): Helstu kostir CGI Kerfis er einfaldleiki þess. Þróun á server side er skýr og 
+   processing model er einfalt og áreiðanlegt.
+   Helstu gallar CGI kerfis er
 b. mod_python
 c. FastCgi and SCGI
 d. mod_wsgi
