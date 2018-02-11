@@ -11,4 +11,3 @@
      skilgreinir full duplex samskipti sem starfar í gegnum single socket á vefnum.
 
 
-  c.
