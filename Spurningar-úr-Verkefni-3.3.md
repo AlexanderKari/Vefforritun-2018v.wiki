@@ -31,5 +31,11 @@ XML:
   </pizza>
 </orders>
 ```
-3.
-
+3.Í OSI MODEL eru 7 mismunandi lög og þau eru:
+Layer 1: Physical Layer<br>
+Layer 2: Data Link Layer<br>
+Layer 3: Network Layer<br>
+Layer 4: Transport Layer<br>
+Layer 5: Session Layer<br>
+Layer 6: Presentation Layer<br>
+Layer 6: Presentation Layer<br>
